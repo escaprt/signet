@@ -42,7 +42,7 @@ Run the build script from anywhere in the repository:
 sandbox/fixtures/build.sh
 ```
 
-`p30_features` needs stellar-cli 30 or newer, and the other fixtures the pinned 25.2.0, because the CLI writes its version into the WASM. With 25.2.0 on `PATH`, point `STELLAR_CLI_30` at the newer binary:
+`p30_features` needs stellar-cli 30 or newer, and the other fixtures the pinned 25.2.0, because the CLI writes its version into the WASM. With 25.2.0 on `PATH`, give the script the newer binary like this:
 
 ```bash
 STELLAR_CLI_30=/path/to/stellar-30.1.0 sandbox/fixtures/build.sh
